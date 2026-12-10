@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Análise Fundamentalista</title>
+  <meta name="description" content="Teste seus conhecimentos de análise fundamentalista em dois níveis: fácil e difícil.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="logo">F</span>
+      <span>Fundamentos<small>Guia de Análise Fundamentalista</small></span>
+    </a>
+    <nav class="topnav">
+      <a href="index.html">Início</a>
+      <a href="index.html#rentabilidade">Rentabilidade</a>
+      <a href="index.html#qualidade">Qualidade</a>
+      <a href="index.html#endividamento">Endividamento</a>
+      <a href="index.html#valuation">Valuation</a>
+      <a class="cta" href="index.html">Guia</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="quiz-hero">
+    <span class="eyebrow">● Teste de conhecimento</span>
+    <h1 style="margin:18px 0 10px;font-size:clamp(32px,5vw,52px);letter-spacing:-1px">Quiz de <span style="background:linear-gradient(120deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent">Análise Fundamentalista</span></h1>
+    <p style="color:var(--muted);max-width:720px;font-size:18px;margin:0">
+      Escolha o nível. O <strong>fácil</strong> fixa conceitos e fórmulas; o <strong>difícil</strong>
+      testa interpretação, armadilhas e combinação de indicadores. As perguntas e alternativas são
+      embaralhadas a cada partida.
+    </p>
+  </section>
+
+  <section id="quiz-shell" class="quiz-shell">
+
+    <!-- SETUP -->
+    <div id="quiz-setup">
+      <h2 style="margin:0 0 4px;font-size:20px">Escolha o nível</h2>
+      <p style="color:var(--muted);margin:0 0 18px;font-size:14.5px">Você pode trocar de nível e jogar quantas vezes quiser.</p>
+      <div id="level-picker" class="level-picker">
+        <button class="level-btn" type="button" data-level="easy">
+          <b>🟢 Nível Fácil</b>
+          <span>Conceitos e fórmulas: ROE, P/L, DY, margens, dívida e liquidez. Ideal para começar.</span>
+        </button>
+        <button class="level-btn" type="button" data-level="hard">
+          <b>🔴 Nível Difícil</b>
+          <span>Pegadinhas: lucro não recorrente, alavancagem, dividend trap, ROIC vs. WACC e leitura cruzada.</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- STAGE -->
+    <div id="quiz-stage" class="hidden">
+      <div class="quiz-bar">
+        <span id="level-label">Nível</span>
+        <span id="counter">Pergunta 1 de 10</span>
+        <span id="score-label">Acertos: 0</span>
+      </div>
+      <div class="progress"><div id="progress-bar"></div></div>
+      <!-- pergunta injetada pelo JS -->
+      <div id="question-area"></div>
+    </div>
+
+    <!-- RESULT -->
+    <div id="quiz-result" class="result"></div>
+
+  </section>
+
+  <div style="text-align:center;margin:0 0 50px">
+    <a class="btn" href="index.html">← Voltar ao guia completo</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Fundamentos</strong> — guia educacional de análise fundamentalista.</p>
+    <p>Quiz com fins de estudo. Não constitui recomendação de investimento.</p>
+    <p><a href="index.html">Início</a> · <a href="index.html#pratica">Análise Prática</a></p>
+  </div>
+</footer>
+
+<script src="assets/quiz.js"></script>
+</body>
+</html>
