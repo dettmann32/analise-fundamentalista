@@ -14,7 +14,7 @@ Para cada indicador, o guia mostra:
 - **Módulo 2 — Rentabilidade e Distribuição:** Lucro Líquido, ROE, ROIC, Dividendos, Payout.
 - **Módulo 3 — Qualidade Operacional:** Margem Bruta, Margem Líquida, Margem EBIT, Margem EBITDA, CAGR de Receitas, CAGR de Lucros.
 - **Módulo 4 — Endividamento:** Dívida Líquida, Dívida Líquida/EBITDA, Dívida Bruta/Patrimônio, Dívida Líquida/Patrimônio, Liquidez Corrente.
-- **Módulo 5 — Valuation:** P/VP, P/L, Dividend Yield, EV/EBITDA, P/Receita.
+- **Módulo 5 — Valuation:** P/VP, P/L, Dividend Yield, EV/EBITDA, P/Receita, Preço Justo de Graham e Preço Teto de Bazin.
 - **Módulo 6 — Análise Prática:** framework dos 5 blocos, combinações que revelam armadilhas e checklist final.
 - **Quiz:** níveis **fácil** e **difícil**, com perguntas e alternativas embaralhadas a cada partida.
 

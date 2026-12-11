@@ -45,7 +45,7 @@
       <a class="btn" href="quiz.html">Testar conhecimento</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>21</b><span>indicadores explicados</span></div>
+      <div class="stat"><b>23</b><span>indicadores explicados</span></div>
       <div class="stat"><b>5</b><span>blocos de análise</span></div>
       <div class="stat"><b>2</b><span>níveis de quiz</span></div>
       <div class="stat"><b>∞</b><span>combinações de análise</span></div>
@@ -876,6 +876,88 @@ Receita Líquida
               <span class="pill">P/L</span>
             </div>
             <p style="margin-top:8px">P/Receita só faz sentido acompanhado de margem. <strong>Receita alta com margem baixa</strong> é volume sem lucro.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- GRAHAM -->
+      <article class="card" id="graham">
+        <h3>Preço Justo de Graham <span class="tag blue">Valuation</span></h3>
+        <p class="lead-in">Preço máximo que um investidor defensivo deveria pagar, combinando o lucro e o patrimônio da empresa.</p>
+        <div class="formula"><span class="var">Preço Justo</span> =
+√( 22,5 × LPA × VPA )
+
+LPA = Lucro Líquido ÷ Nº de ações
+VPA = Patrimônio Líquido ÷ Nº de ações
+
+22,5 = P/L máximo de 15 × P/VP máximo de 1,5</div>
+        <div class="blocks">
+          <div class="block">
+            <h4><span class="dot green"></span>Como interpretar</h4>
+            <p>É o preço em que a ação seria negociada a um P/L de 15 e um P/VP de 1,5 ao mesmo tempo. Se o preço de mercado estiver <strong>abaixo</strong> do preço justo, existe margem de segurança; acima, você paga mais do que os limites de Graham.</p>
+          </div>
+          <div class="block">
+            <h4><span class="dot red"></span>Como ele engana</h4>
+            <ul>
+              <li><strong>Lucro não recorrente</strong> infla o LPA e eleva o preço justo artificialmente.</li>
+              <li><strong>VPA contábil</strong> pode não refletir o valor real dos ativos (intangíveis, imóveis antigos).</li>
+              <li><strong>LPA ou VPA negativos</strong> tornam a raiz impossível — a fórmula simplesmente não se aplica.</li>
+              <li><strong>Ignora crescimento, ROIC, dívida e qualidade:</strong> empresas excelentes podem valer mais que o teto calculado.</li>
+              <li><strong>O 22,5 é uma regra histórica</strong> (mercado americano do século XX), não um valor intrínseco universal.</li>
+            </ul>
+          </div>
+          <div class="block">
+            <h4><span class="dot blue"></span>Combine com</h4>
+            <div class="pill-row">
+              <span class="pill">ROE</span>
+              <span class="pill">P/L</span>
+              <span class="pill">P/VP</span>
+              <span class="pill">DL / EBITDA</span>
+              <span class="pill">FCO / Lucro</span>
+            </div>
+            <p style="margin-top:8px">ROE alto e consistente pode justificar um P/VP acima de 1,5. Use Graham como <strong>ponto de partida conservador</strong>, nunca como preço-alvo definitivo.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- BAZIN -->
+      <article class="card" id="bazin">
+        <h3>Preço Teto de Bazin <span class="tag blue">Valuation</span></h3>
+        <p class="lead-in">Preço máximo para comprar uma ação pensando em renda, garantindo um dividend yield mínimo.</p>
+        <div class="formula"><span class="var">Preço Teto</span> =
+DPA
+────────────
+Yield mínimo
+
+Com yield mínimo de 6%:
+Preço Teto = DPA ÷ 0,06
+
+DPA = dividendos por ação (12 meses)</div>
+        <div class="blocks">
+          <div class="block">
+            <h4><span class="dot green"></span>Como interpretar</h4>
+            <p>Bazin propôs comprar somente quando o dividend yield fosse de pelo menos <strong>6%</strong>. O preço teto é o valor que entrega exatamente esse yield. Abaixo dele, a margem de segurança aumenta; acima, o retorno em dividendos fica menor que o mínimo exigido.</p>
+          </div>
+          <div class="block">
+            <h4><span class="dot red"></span>Como ele engana</h4>
+            <ul>
+              <li><strong>DPA passado não garante o futuro:</strong> o dividendo pode ser cortado.</li>
+              <li><strong>Dividendo extraordinário</strong> infla o DPA e cria um preço teto irreal.</li>
+              <li><strong>Payout acima de 100%</strong> ou dividendo pago com dívida tornam o yield insustentável.</li>
+              <li><strong>Yield alto porque o preço caiu</strong> pode ser armadilha, não oportunidade.</li>
+              <li><strong>Os 6% fixos ignoram o nível de juros:</strong> compare com a taxa livre de risco e com alternativas de renda fixa.</li>
+            </ul>
+          </div>
+          <div class="block">
+            <h4><span class="dot blue"></span>Combine com</h4>
+            <div class="pill-row">
+              <span class="pill">Payout</span>
+              <span class="pill">FCO</span>
+              <span class="pill">Dívida Líquida</span>
+              <span class="pill">Dividend Yield</span>
+              <span class="pill">Lucro Líquido</span>
+            </div>
+            <p style="margin-top:8px">Use um <strong>DPA médio de 3 a 5 anos</strong> para suavizar anos atípicos e confirme se o caixa livre cobre os dividendos antes de comprar.</p>
           </div>
         </div>
       </article>

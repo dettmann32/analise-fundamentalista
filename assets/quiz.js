@@ -111,6 +111,28 @@
         ],
         answer: 0,
         explain: "ROIC = NOPAT ÷ Capital Investido. Diferente do ROE, ele considera também o capital de terceiros (dívida)."
+      },
+      {
+        q: "O Preço Justo de Graham é calculado por:",
+        options: [
+          "√(22,5 × LPA × VPA)",
+          "DPA ÷ 0,06",
+          "LPA ÷ Preço da ação",
+          "Preço da ação ÷ LPA"
+        ],
+        answer: 0,
+        explain: "Preço Justo de Graham = √(22,5 × LPA × VPA), em que 22,5 vem de um P/L máximo de 15 e um P/VP máximo de 1,5."
+      },
+      {
+        q: "O Preço Teto de Bazin com yield mínimo de 6% é:",
+        options: [
+          "DPA ÷ 0,06",
+          "DPA × 0,06",
+          "LPA ÷ VPA",
+          "√(22,5 × LPA × VPA)"
+        ],
+        answer: 0,
+        explain: "Preço Teto de Bazin = DPA ÷ yield mínimo. Com 6%, divide-se o dividendo por ação por 0,06."
       }
     ],
 
@@ -246,6 +268,17 @@
         ],
         answer: 0,
         explain: "DB/PL ignora o caixa. A Dívida Líquida (dívida bruta − caixa) mostra a alavancagem real. Mesmo assim, é preciso checar se o caixa é realmente disponível e os vencimentos."
+      },
+      {
+        q: "Uma empresa pagou DPA de R$ 3,00 no último ano, mas R$ 2,00 vieram de um dividendo extraordinário. Com yield mínimo de 6%, qual é a leitura mais cuidadosa do Preço Teto de Bazin?",
+        options: [
+          "Recalcular com o DPA recorrente de R$ 1,00: o teto cai para R$ 16,67, em vez dos R$ 50,00 ilusórios com o DPA inflado",
+          "Usar os R$ 3,00, pois o Preço Teto de Bazin sempre considera os últimos 12 meses",
+          "Ignorar o dividendo e calcular o teto pelo Lucro Líquido",
+          "O Preço Teto de Bazin não depende do dividendo pago"
+        ],
+        answer: 0,
+        explain: "DPA ÷ 0,06: com R$ 3,00 chega-se a R$ 50,00, mas R$ 2,00 são extraordinários. Usando o DPA recorrente de R$ 1,00, o preço teto real é R$ 16,67. Sempre normalize o DPA (por exemplo, com a média de 3 a 5 anos)."
       }
     ]
   };
